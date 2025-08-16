@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Airflow & data
+logs/
+plugins/__pycache__/
+airflow.db
+airflow-webserver.pid
+webserver_config.py
+
+# Local data outputs
+data/
+mongo_data/
+
+# OS
+.DS_Store
+Thumbs.db
